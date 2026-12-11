@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -path ./vendor -prune -o -path ./node_modules -prune -o -path ./.git -prune -o -type f \\\\\\( -iname \"*.sql\" -o -iname \"*.png\" -o -iname \"*.jpg\" -o -iname \"*.jpeg\" -o -iname \"*.svg\" -o -iname \"*.pdf\" -o -iname \"*.mmd\" -o -iname \"*.puml\" -o -iname \"*.drawio\" -o -iname \"*.dbml\" -o -iname \"*diagram*\" -o -iname \"*schema*\" \\\\\\) -print 2>/dev/null | head -100)",
+      "Bash(grep -rin \"erd\\\\|entity relationship\\\\|diagram\" README.md .agents .claude .codex anti-slop 2>/dev/null | head -20)",
+      "Bash(ls -1 app/Http/Controllers/../Requests 2>/dev/null; ls -1 app/Http; wc -l app/Http/Controllers/*.php app/Models/*.php)"
+    ]
+  }
+}
